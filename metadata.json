@@ -1,0 +1,5 @@
+{
+  "name": "Excel Cleaner",
+  "description": "A beginner-friendly tool to upload, clean, and fix common Excel file issues like blank cells, duplicates, and extra spaces.",
+  "requestFramePermissions": []
+}
